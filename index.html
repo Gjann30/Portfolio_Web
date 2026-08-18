@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ginnel | Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="progress" id="progress"></div>
+    <header class="navbar">
+      <a class="logo" href="#home">G<span>.</span></a>
+      <nav>
+        <a href="#home">Home</a><a href="#about">About</a
+        ><a href="#skills">Skills</a> <a href="#projects">Projects</a
+        ><a href="#experience">Experience</a> <a href="#resume">Resume</a
+        ><a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section id="home" class="hero reveal">
+      <div>
+        <p class="eyebrow">COMPUTER SCIENCE • IT PROFESSIONAL</p>
+        <h1>Hi, I'm <span>Ginnel</span>.</h1>
+        <h2>Building skills. Solving problems. Growing in IT.</h2>
+        <p class="intro">
+          A Computer Science graduate with administrative and
+          property-management experience, passionate about technology and ready
+          to grow in an IT-focused role.
+        </p>
+        <div class="buttons">
+          <a class="btn primary" href="#projects">View My Work</a
+          ><a class="btn secondary" href="#resume">View Resume</a>
+        </div>
+      </div>
+      <div class="code-card">
+        <div class="dots"><i></i><i></i><i></i></div>
+        <pre><code><b>const</b> developer = {
+  name: <em>"Ginnel"</em>,
+  degree: <em>"BS Computer Science"</em>,
+  focus: <em>"IT"</em>,
+  mindset: <em>"Always learning"</em>
+};</code></pre>
+      </div>
+    </section>
+
+    <section id="about" class="section reveal">
+      <p class="eyebrow">01 / ABOUT</p>
+      <h2 class="title">About Me</h2>
+      <div class="grid about">
+        <article class="card">
+          <div class="avatar">G</div>
+          <h3>Computer Science Graduate</h3>
+          <p>
+            I'm a Bachelor of Science in Computer Science graduate from Mabini
+            Colleges Inc. I enjoy learning technology, solving practical
+            problems, and improving my digital skills.
+          </p>
+        </article>
+        <div class="copy">
+          <p>
+            My professional experience has strengthened my attention to detail,
+            organization, documentation, inventory management, and day-to-day
+            computer work.
+          </p>
+          <p>
+            I'm now looking to apply those strengths in an IT-related
+            environment where I can continue learning and contribute to a team.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section reveal">
+      <p class="eyebrow">02 / SKILLS</p>
+      <h2 class="title">What I Bring</h2>
+      <div class="grid cards">
+        <article class="card">
+          <small>01</small>
+          <h3>Computer Literacy</h3>
+          <p>
+            Comfortable with common computer-based tasks, digital documentation,
+            and office workflows.
+          </p>
+        </article>
+        <article class="card">
+          <small>02</small>
+          <h3>Problem Solving</h3>
+          <p>
+            Approaches tasks carefully, identifies issues, and works toward
+            practical solutions.
+          </p>
+        </article>
+        <article class="card">
+          <small>03</small>
+          <h3>Organization</h3>
+          <p>
+            Experienced in records, inventory, property documentation, and
+            organized processes.
+          </p>
+        </article>
+        <article class="card">
+          <small>04</small>
+          <h3>Adaptability</h3>
+          <p>
+            Willing to learn new technologies, tools, systems, and processes.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section reveal">
+      <p class="eyebrow">03 / PROJECTS</p>
+      <h2 class="title">Selected Projects</h2>
+      <div class="grid cards">
+        <article class="card">
+          <small>01</small>
+          <h3>Personal Portfolio</h3>
+          <p>
+            A responsive personal website designed with HTML and CSS to showcase
+            professional information and IT skills.
+          </p>
+          <div class="tags">
+            <span>HTML</span><span>CSS</span><span>Responsive</span>
+          </div>
+        </article>
+        <article class="card">
+          <small>02</small>
+          <h3>Inventory Workflow</h3>
+          <p>
+            Practical experience supporting inventory, supply records, property
+            issuance, and documentation workflows.
+          </p>
+          <div class="tags"><span>Records</span><span>Inventory</span></div>
+        </article>
+        <article class="card">
+          <small>03</small>
+          <h3>Future IT Projects</h3>
+          <p>
+            A space ready for future software, web, database, or IT support
+            projects as my portfolio grows.
+          </p>
+          <div class="tags"><span>Development</span><span>IT</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="section reveal">
+      <p class="eyebrow">04 / EXPERIENCE</p>
+      <h2 class="title">Professional Experience</h2>
+      <div class="timeline">
+        <div class="dot"></div>
+        <p class="date">September 2022 — Present</p>
+        <h3>Administrative Aide</h3>
+        <h4>Camarines Norte Provincial Hospital · Daet, Camarines Norte</h4>
+        <ul>
+          <li>Receive and inspect deliveries.</li>
+          <li>
+            Process transfer, condemnation, and issuance of property equipment.
+          </li>
+          <li>Handle liquidation of supplies.</li>
+          <li>Maintain inventory of supplies and related records.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="resume" class="section reveal">
+      <p class="eyebrow">05 / RESUME</p>
+      <h2 class="title">My Resume</h2>
+      <div class="resume card">
+        <div class="resume-head">
+          <div class="resume-icon">CV</div>
+          <div>
+            <h3 id="resumeName">No resume imported</h3>
+            <p id="resumeStatus">
+              Choose your PDF resume to preview it here. The file stays in your
+              browser.
+            </p>
+          </div>
+        </div>
+        <label class="btn primary" for="resumeInput">Import Resume PDF</label>
+        <input
+          id="resumeInput"
+          type="file"
+          accept=".pdf,application/pdf"
+          hidden
+        />
+        <div id="viewer" class="viewer hidden">
+          <div class="viewerbar">
+            <span>Resume Preview</span><button id="close">Close</button>
+          </div>
+          <iframe id="frame" title="Resume PDF preview"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="section compact reveal">
+      <p class="eyebrow">06 / EDUCATION</p>
+      <h2 class="title">Education</h2>
+      <div class="education card">
+        <b>2022</b>
+        <div>
+          <h3>Bachelor of Science in Computer Science</h3>
+          <p>Mabini Colleges Inc.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section reveal">
+      <div class="contact card">
+        <p class="eyebrow">07 / CONTACT</p>
+        <h2>Let's connect.</h2>
+        <p>Interested in an IT opportunity? Feel free to reach out.</p>
+        <a class="btn primary" href="mailto:ginneldemata@gmail.com"
+          >Send an Email</a
+        ><small></small>
+      </div>
+    </section>
+    <footer>© 2020 Ginnel. Built with HTML & CSS.</footer>
+    <script src="script.js"></script>
+  </body>
+</html>
